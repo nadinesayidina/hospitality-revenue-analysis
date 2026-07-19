@@ -1,0 +1,5 @@
+﻿room_id,room_class,price_factor,room_share
+RT1,Standard,0.75,0.43
+RT2,Deluxe,1.0,0.31
+RT3,Executive,1.35,0.18
+RT4,Suite,2.1,0.08

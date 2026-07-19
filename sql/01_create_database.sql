@@ -1,0 +1,1 @@
+CREATE DATABASE hospitality_revenue_analysis;

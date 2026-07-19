@@ -1,0 +1,8 @@
+﻿table,column,description
+fact_bookings,adr,Average daily room rate
+fact_bookings,gross_booking_value,ADR multiplied by nights
+fact_bookings,realized_revenue,Recognized revenue after booking outcome
+fact_bookings,commission_amount,Platform commission deducted
+fact_bookings,net_revenue,Realized revenue minus commission
+fact_aggregated_bookings,available_rooms,Daily rooms available
+fact_aggregated_bookings,successful_bookings,Bookings recorded for stay date

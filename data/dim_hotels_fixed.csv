@@ -1,0 +1,13 @@
+hotel_id,hotel_name,city,hotel_category,star_rating,total_rooms
+H001,Nusantara Grand Jakarta,Jakarta,Luxury,5,220
+H002,Nusantara Central Jakarta,Jakarta,Business,4,180
+H003,Nusantara Bay Bali,Bali,Luxury,5,210
+H004,Nusantara Ubud Retreat,Bali,Resort,5,150
+H005,Nusantara Surabaya Plaza,Surabaya,Business,4,170
+H006,Nusantara Heritage Surabaya,Surabaya,Luxury,5,140
+H007,Nusantara Bandung Heights,Bandung,Resort,4,160
+H008,Nusantara Braga Bandung,Bandung,Business,4,135
+H009,Nusantara Airport Jakarta,Jakarta,Business,4,155
+H010,Nusantara Seminyak Bali,Bali,Resort,5,185
+H011,Nusantara Tunjungan Surabaya,Surabaya,Business,4,145
+H012,Nusantara Dago Bandung,Bandung,Luxury,5,130
